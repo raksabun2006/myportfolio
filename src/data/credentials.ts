@@ -36,6 +36,75 @@ export interface CredentialItem {
 
 export const credentialsData: CredentialItem[] = [
   {
+    id: "introduction-to-cybersecurity-cisco",
+    title: "Introduction to Cybersecurity",
+    issuerName: "Cisco Networking Academy",
+    issuerHighlight: "Cisco Networking Academy",
+    issuerHighlightColor: "text-cyan-400",
+    issueDate: "Dec 28, 2026",
+    category: "Fundamentals",
+    duration: "Cisco Networking Academy Course",
+    credentialType: "Course Certificate",
+    authority: "Cisco Networking Academy",
+    tags: [
+      "Cybersecurity",
+      "Network Security",
+      "Privacy",
+      "Cyber Threats",
+      "Security Best Practices",
+      "Cisco Networking Academy",
+    ],
+    image: "/certificates/introduction-to-cybersecurity-cisco.png",
+    pdfUrl: "/certificates/introduction-to-cybersecurity-cisco.pdf",
+    credentialId: "25dbf2bc-e62c-4ecb-85fa-550fad713538",
+    verifyUrl: "/certificates/introduction-to-cybersecurity-cisco.pdf",
+    description:
+      "Successfully completed the Cisco Networking Academy Introduction to Cybersecurity course, covering foundational cybersecurity concepts, common threats, privacy, and security practices.",
+    highlights: [
+      "Completed the official Cisco Networking Academy Introduction to Cybersecurity course",
+      "Developed foundational awareness of cyber threats and attack vectors",
+      "Learned core principles for protecting personal and organizational information",
+      "Introduced to security careers and responsible cybersecurity practices",
+    ],
+    curriculum: [
+      {
+        moduleNumber: "01",
+        title: "Cybersecurity Fundamentals",
+        description:
+          "Introduces the importance of cybersecurity and foundational concepts for protecting systems and data.",
+        skills: ["Cybersecurity Basics", "Security Principles", "Digital Protection"],
+      },
+      {
+        moduleNumber: "02",
+        title: "Common Cyber Threats",
+        description:
+          "Explores common threats and how attackers attempt to compromise users, devices, and networks.",
+        skills: ["Threat Awareness", "Attack Types", "Risk Recognition"],
+      },
+      {
+        moduleNumber: "03",
+        title: "Privacy and Data Protection",
+        description:
+          "Introduces privacy concerns and practical methods for safeguarding personal and organizational information.",
+        skills: ["Privacy", "Data Protection", "Information Security"],
+      },
+      {
+        moduleNumber: "04",
+        title: "Security Best Practices",
+        description:
+          "Presents practical behaviors and controls that support safer use of devices and online services.",
+        skills: ["Security Practices", "Safe Technology Use", "Digital Hygiene"],
+      },
+      {
+        moduleNumber: "05",
+        title: "Cybersecurity Careers",
+        description:
+          "Provides an introduction to cybersecurity career paths and opportunities in the field.",
+        skills: ["Career Awareness", "Professional Development", "Cybersecurity Roles"],
+      },
+    ],
+  },
+  {
     id: "fullstack-istad",
     title: "Full Stack Web Development (IT Expert 3rd Generation)",
     issuerName: "Ministry of Post and Telecommunications & CBRD Fund / ISTAD",
