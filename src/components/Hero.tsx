@@ -3,7 +3,7 @@
 import React, { useState, useEffect, useRef, useMemo, useSyncExternalStore } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Mail, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { useLocale } from "@/context/LocaleContext";
 
 const HERO_TITLES: Record<"en" | "km", string[]> = {
@@ -210,13 +210,6 @@ export default function Hero() {
         </div>
 
         <div className="mt-6 flex flex-wrap gap-2.5 sm:gap-3">
-          <Link
-            href={`/${locale}/projects`}
-            className="inline-flex min-w-[8.5rem] flex-1 items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 sm:flex-none sm:px-5"
-          >
-            {t("viewProjects")}
-            <ArrowRight className="h-4 w-4" />
-          </Link>
           <Link
             href={`/${locale}/contact`}
             className="inline-flex min-w-[8.5rem] flex-1 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-4 py-3 text-sm font-semibold text-zinc-800 shadow-xs transition-all hover:-translate-y-0.5 hover:border-zinc-300 hover:bg-zinc-50 dark:border-white/10 dark:bg-white/[0.03] dark:text-zinc-100 dark:hover:border-white/20 dark:hover:bg-white/[0.06] sm:flex-none sm:px-5"
